@@ -1,5 +1,5 @@
 # Off-Equatorial-Orbits-around-Magnetically-Charged-Black-Holes
-Codes to support theta(r) figures
+Codes to generate theta-r relatioinship.
 
 ### `Static_theta_r.py`
 Calculates the θ(r) relation for a charged particle orbiting a **static, spherically symmetric** MBH.
